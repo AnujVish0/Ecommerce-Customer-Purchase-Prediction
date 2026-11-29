@@ -29,7 +29,7 @@ Evaluated on 2,000 unseen test sessions (`1,296` buyers, `704` non-buyers):
 * **Confusion Matrix counts:** `1,128` True Positives | `279` True Negatives | `425` False Positives | `168` False Negatives
 
 ## 5. Model evaluation visuals
-![Confusion Matrix](screenshots/Confusion_Matrix.png)
+![Confusion Matrix](Screenshots/Confusion_Matrix.png)
 
 ![ROC Curve](screenshots/ROC_Curve.png)
 
