@@ -33,7 +33,7 @@ Evaluated on 2,000 unseen test sessions (`1,296` buyers, `704` non-buyers):
 
 ![ROC Curve](Screenshots/ROC_Curve.png)
 
-*Executive report (readable without Colab):* [ShopSmart Project Report (PDF)](screenshots/shopsmart_purchase_prediction_report.pdf)
+*Executive report (readable without Colab):* [ShopSmart Project Report (PDF)](Screenshots/ShopSmart_E-Commerce_Customer_Purchase_Prediction_Report.pdf)
 
 ## 6. Key findings
 1. **Cart depth and membership status are the top purchase drivers:** Standardised Logistic Regression coefficients show `Cart_Items` (**+0.58**), `Membership_Type_Premium` (**+0.54**), and `Cart_Value_INR` (**+0.41**) have the strongest positive impact on checkout completion.
