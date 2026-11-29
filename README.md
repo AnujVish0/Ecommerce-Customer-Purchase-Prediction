@@ -31,7 +31,7 @@ Evaluated on 2,000 unseen test sessions (`1,296` buyers, `704` non-buyers):
 ## 5. Model evaluation visuals
 ![Confusion Matrix](Screenshots/Confusion_Matrix.png)
 
-![ROC Curve](screenshots/ROC_Curve.png)
+![ROC Curve](Screenshots/ROC_Curve.png)
 
 *Executive report (readable without Colab):* [ShopSmart Project Report (PDF)](screenshots/shopsmart_purchase_prediction_report.pdf)
 
